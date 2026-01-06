@@ -1,0 +1,156 @@
+{
+  "default_internal_links": [
+    {
+      "label": "Business Funding Marketplace",
+      "url": "https://www.distilledfunding.com/marketplace"
+    },
+    {
+      "label": "Personal Funding Marketplace",
+      "url": "https://www.distilledfunding.com/marketplace"
+    }
+  ],
+  "tag_aliases": {
+    "mca": [
+      "merchant cash advance",
+      "mca",
+      "cash advance"
+    ],
+    "line_of_credit": [
+      "line of credit",
+      "loc"
+    ],
+    "term_loan": [
+      "term loan",
+      "business term loan"
+    ],
+    "sba_loan": [
+      "sba",
+      "sba loan",
+      "sba 7(a)",
+      "7a"
+    ],
+    "equipment_financing": [
+      "equipment financing",
+      "equipment loan"
+    ],
+    "invoice_factoring": [
+      "factoring",
+      "invoice factoring",
+      "ar financing"
+    ],
+    "revenue_based_financing": [
+      "revenue based financing",
+      "rbf",
+      "revenue-based financing"
+    ],
+    "business_credit": [
+      "business credit",
+      "credit building",
+      "tradelines"
+    ],
+    "personal_loan": [
+      "personal loan",
+      "unsecured personal loan"
+    ],
+    "home_equity": [
+      "home equity loan",
+      "heloc",
+      "home equity"
+    ]
+  },
+  "pages": [
+    {
+      "key": "term_loan",
+      "label": "Business Term Loans",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "term loan",
+        "business term loan"
+      ]
+    },
+    {
+      "key": "line_of_credit",
+      "label": "Business Line of Credit",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "line of credit",
+        "loc"
+      ]
+    },
+    {
+      "key": "sba_loan",
+      "label": "SBA Loans",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "sba",
+        "7a",
+        "sba 7(a)"
+      ]
+    },
+    {
+      "key": "invoice_factoring",
+      "label": "Invoice Factoring",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "factoring",
+        "invoice factoring"
+      ]
+    },
+    {
+      "key": "revenue_based_financing",
+      "label": "Revenue-Based Financing",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "revenue based financing",
+        "rbf"
+      ]
+    },
+    {
+      "key": "equipment_financing",
+      "label": "Equipment Financing",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "equipment financing",
+        "equipment loan"
+      ]
+    },
+    {
+      "key": "mca",
+      "label": "Merchant Cash Advance",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "mca",
+        "merchant cash advance"
+      ]
+    },
+    {
+      "key": "business_credit",
+      "label": "Business Credit Building",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "business credit",
+        "tradelines",
+        "credit building"
+      ]
+    },
+    {
+      "key": "personal_loan",
+      "label": "Unsecured Personal Loans",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "personal loan",
+        "unsecured personal loan"
+      ]
+    },
+    {
+      "key": "home_equity",
+      "label": "Home Equity / HELOC",
+      "url": "https://www.distilledfunding.com/marketplace",
+      "tags": [
+        "heloc",
+        "home equity loan",
+        "home equity"
+      ]
+    }
+  ]
+}

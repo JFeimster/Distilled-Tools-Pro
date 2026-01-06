@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Match Me — Find the Best Funding Fit</title>
+  <meta name="description" content="Answer a few questions and get the best-fit funding partner recommendations. Educational only." />
+  <meta property="og:title" content="Match Me — Funding Fit Wizard" />
+  <meta property="og:description" content="Answer a few questions and get best-fit funding partners. Educational only." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/img/og.png" />
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script defer src="/assets/js/core.js"></script>
+  <script defer src="/assets/js/embed.js"></script>
+  <script defer src="/assets/js/tools/match-me.js"></script>
+</head>
+<body>
+  <header class="site-header" data-embed-hide>
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-mark" src="/assets/img/logo.svg" alt="Distilled Funding" />
+        <div class="brand-text">
+          <div class="brand-name">Distilled Funding</div>
+          <div class="brand-sub">Tools</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/directory/">Directory</a>
+        <a class="nav-link" href="/deal-calculator/">Deal Calculator</a>
+        <a class="nav-link" href="/fundability-check/">Fundability</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 22px 0 40px;">
+    <section class="hero" style="padding:0; margin-bottom: 10px;">
+      <div>
+        <h1 class="h1" style="font-size:34px; margin-bottom:10px;">Match Me</h1>
+        <p class="lead" style="margin-bottom: 0;">
+          Tell us your situation. We’ll recommend 3 best-fit partners and pre-filter the directory.
+        </p>
+        <p class="note" style="margin-top:10px;">
+          <strong>Disclaimer:</strong> Educational only. Not a credit decision, offer, or commitment.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Embed into Wix</div>
+        <p class="muted" style="margin-top:0;">
+          Use <code>?embed=1</code> for clean embeds.
+        </p>
+        <div class="codeblock">
+          <code>&lt;iframe src="https://YOUR-VERCEL-DOMAIN/match-me/?embed=1" style="width:100%;height:1350px;border:0"&gt;&lt;/iframe&gt;</code>
+        </div>
+      </div>
+    </section>
+
+    <div class="card">
+      <div class="form-grid">
+        <div>
+          <div class="card-title">Your snapshot</div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Time in business (months)</div>
+              <input class="input" id="mm_months" type="number" value="18" min="0" step="1" />
+            </div>
+            <div class="field">
+              <div class="label">Monthly revenue ($)</div>
+              <input class="input" id="mm_rev" type="number" value="45000" min="0" step="1000" />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Average bank balance ($)</div>
+              <input class="input" id="mm_bal" type="number" value="25000" min="0" step="1000" />
+            </div>
+            <div class="field">
+              <div class="label">Owner credit score (approx)</div>
+              <input class="input" id="mm_fico" type="number" value="680" min="300" max="850" step="5" />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Strictness</div>
+              <select class="input" id="mm_strict">
+                <option value="balanced" selected>Balanced</option>
+                <option value="aggressive">Aggressive (more options)</option>
+                <option value="conservative">Conservative (tighter fit)</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">How confident are your numbers?</div>
+              <select class="input" id="mm_conf">
+                <option value="normal" selected>Normal</option>
+                <option value="rough">Rough estimate</option>
+                <option value="verified">Verified docs</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Startup?</div>
+              <select class="input" id="mm_startup">
+                <option value="no" selected>No</option>
+                <option value="yes">Yes</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">Sole proprietor?</div>
+              <select class="input" id="mm_sole">
+                <option value="no" selected>No</option>
+                <option value="yes">Yes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">What do you need?</div>
+              <select class="input" id="mm_product">
+                <option value="working_capital" selected>Working capital</option>
+                <option value="acquisition">Business acquisition</option>
+                <option value="inventory">Inventory / growth</option>
+                <option value="equipment">Equipment</option>
+                <option value="personal">Personal funding</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">Priority</div>
+              <select class="input" id="mm_urgency">
+                <option value="balanced" selected>Balanced</option>
+                <option value="fast">Fast money</option>
+                <option value="best">Best pricing</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top: 10px;">
+            <button class="btn btn-ghost" id="mm_reset" type="button">Reset</button>
+            <a class="btn btn-small" id="mm_open_dir" href="/directory/?embed=1">Open filtered directory</a>
+          </div>
+
+          <div class="note" style="margin-top: 12px;">
+            This uses the partner minimums you’ve stored (when available). If your dataset doesn’t include a requirement, the wizard treats it as “unknown,” not a rejection.
+          </div>
+        </div>
+
+        <div>
+          <div class="card-title">Top recommendations</div>
+          <div class="muted" style="margin-top:0;">Scanned partners: <strong id="mm_count">0</strong></div>
+          <div id="mm_results" style="margin-top: 12px;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

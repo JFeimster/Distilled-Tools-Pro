@@ -1,0 +1,79 @@
+<!-- Lead Form Component — Distilled Tools Pro (Stage 3)
+Usage:
+- Paste this block where you want the lead capture module.
+- Ensure /assets/js/lead.js is included on the page.
+- Optional: add data-df-results-source="#selector" to capture results text automatically.
+-->
+<section class="card" id="lead">
+  <div class="card-title">Get a financing game plan</div>
+  <p class="muted" style="margin-top:0;">
+    Want a quick sanity-check on your structure? Send the deal basics and we’ll reply with a suggested next step and
+    what lenders will care about most.
+  </p>
+
+  <form class="lead-form" data-df-lead-form="1">
+    <!-- Honeypot (bots fill this) -->
+    <input type="text" name="company" autocomplete="off" tabindex="-1" style="position:absolute;left:-9999px;opacity:0;" />
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Name</div>
+        <input class="input" name="name" type="text" placeholder="Jane Founder" required />
+      </div>
+      <div class="field">
+        <div class="label">Email</div>
+        <input class="input" name="email" type="email" placeholder="jane@company.com" required />
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Phone (optional)</div>
+        <input class="input" name="phone" type="tel" placeholder="(555) 555-5555" />
+      </div>
+      <div class="field">
+        <div class="label">Role</div>
+        <select class="input" name="role">
+          <option value="buyer" selected>Buyer</option>
+          <option value="seller">Seller</option>
+          <option value="broker">Broker</option>
+          <option value="advisor">Advisor</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="label">What are you trying to buy? (1–2 sentences)</div>
+      <textarea class="input" name="message" rows="4" placeholder="Business type, price range, timeline, and what you already have lined up." required></textarea>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Purchase Price ($)</div>
+        <input class="input" name="purchase_price" type="number" min="0" step="1000" placeholder="500000" />
+      </div>
+      <div class="field">
+        <div class="label">Cash available for down payment ($)</div>
+        <input class="input" name="cash_down" type="number" min="0" step="1000" placeholder="75000" />
+      </div>
+    </div>
+
+    <!-- Optional hidden results payload (filled by lead.js when present) -->
+    <input type="hidden" name="tool_results" value="" />
+
+    <label class="consent">
+      <input type="checkbox" name="consent" required />
+      <span>I agree to be contacted about this request. No spam, no selling my info.</span>
+    </label>
+
+    <div class="cta-row" style="margin-top:12px;">
+      <button class="btn btn-primary" type="submit">Send</button>
+      <button class="btn btn-ghost" type="button" data-df-fill-results="1">Attach calculator results</button>
+      <span class="pill" data-df-status="1" data-state="neutral">Ready</span>
+    </div>
+
+    <div class="note" style="margin-top:10px;">
+      Educational only. Submitting this form does not guarantee approval or funding.
+    </div>
+  </form>
+</section>

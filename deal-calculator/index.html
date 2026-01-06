@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business Acquisition Deal Calculator</title>
+  <meta name="description" content="Estimate down payment, monthly payments, and DSCR for a small business acquisition deal." />
+  <meta property="og:title" content="Business Acquisition Deal Calculator" />
+  <meta property="og:description" content="Estimate down payment, monthly payments, and DSCR for a small business acquisition deal." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/img/og.png" />
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script defer src="/assets/js/core.js"></script>
+  <script defer src="/assets/js/embed.js"></script>
+  <script defer src="/assets/js/tools/deal-calculator.js"></script>
+  <script defer src="/assets/js/lead.js"></script>
+</head>
+<body>
+  <header class="site-header" data-embed-hide>
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-mark" src="/assets/img/logo.svg" alt="Distilled Funding" />
+        <div class="brand-text">
+          <div class="brand-name">Distilled Funding</div>
+          <div class="brand-sub">Tools</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/privacy.html">Privacy</a>
+        <a class="nav-link" href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 22px 0 40px;">
+    <section class="hero" style="padding:0; margin-bottom: 10px;">
+      <div>
+        <h1 class="h1" style="font-size:34px; margin-bottom:10px;">Business Acquisition Deal Calculator</h1>
+        <p class="lead" style="margin-bottom: 0;">
+          Run fast math on down payment, payments, and DSCR (debt service coverage ratio).
+          Educational estimates only — underwriting varies.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Embed into Wix</div>
+        <p class="muted" style="margin-top:0;">
+          Use <code>?embed=1</code> to hide the header and tighten spacing.
+        </p>
+        <div class="codeblock">
+          <code>&lt;iframe src="https://YOUR-VERCEL-DOMAIN/deal-calculator/?embed=1" style="width:100%;height:980px;border:0"&gt;&lt;/iframe&gt;</code>
+        </div>
+      </div>
+    </section>
+
+    <div class="card">
+      <div class="form-grid">
+        <div>
+          <div class="card-title">Deal Inputs</div>
+
+          <div class="field">
+            <div class="label">Purchase price ($)</div>
+            <input class="input" id="p_price" type="number" value="500000" min="0" step="1000" />
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Buyer down payment (%)</div>
+              <input class="input" id="p_down_pct" type="number" value="15" min="0" max="100" step="0.5" />
+            </div>
+            <div class="field">
+              <div class="label">Seller note (%)</div>
+              <input class="input" id="p_seller_pct" type="number" value="25" min="0" max="100" step="0.5" />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Seller note APR (%)</div>
+              <input class="input" id="p_seller_rate" type="number" value="8.5" min="0" max="50" step="0.1" />
+            </div>
+            <div class="field">
+              <div class="label">Seller term (years)</div>
+              <input class="input" id="p_seller_years" type="number" value="5" min="1" max="30" step="1" />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Bank/SBA APR (%)</div>
+              <input class="input" id="p_bank_rate" type="number" value="11.25" min="0" max="50" step="0.1" />
+            </div>
+            <div class="field">
+              <div class="label">Bank/SBA term (years)</div>
+              <input class="input" id="p_bank_years" type="number" value="10" min="1" max="30" step="1" />
+            </div>
+          </div>
+
+          <p class="note">
+            Tip: Down % + Seller % + Bank % should total 100%. This tool auto-calculates Bank % as the remainder.
+          </p>
+        </div>
+
+        <div>
+          <div class="card-title">Cash Flow Inputs (for DSCR)</div>
+
+          <div class="field">
+            <div class="label">Annual EBITDA ($)</div>
+            <input class="input" id="p_ebitda" type="number" value="175000" min="0" step="1000" />
+          </div>
+
+          <div class="field">
+            <div class="label">Annual owner salary to replace ($)</div>
+            <input class="input" id="p_owner_salary" type="number" value="80000" min="0" step="1000" />
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Annual capex/maintenance reserve ($)</div>
+              <input class="input" id="p_capex" type="number" value="15000" min="0" step="500" />
+            </div>
+            <div class="field">
+              <div class="label">Annual working capital buffer ($)</div>
+              <input class="input" id="p_wc" type="number" value="10000" min="0" step="500" />
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label">Other annual debt payments ($)</div>
+            <input class="input" id="p_other_debt" type="number" value="0" min="0" step="500" />
+          </div>
+
+          <p class="note">
+            Simplified DSCR: (EBITDA − salary − reserves − other debt) ÷ (new annual debt service).
+          </p>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:10px; margin-top:14px; flex-wrap:wrap; align-items:center;">
+        <button class="btn btn-primary" id="calcBtn" type="button">Calculate</button>
+        <button class="btn btn-ghost" id="resetBtn" type="button">Reset</button>
+        <div id="healthTag" class="pill" data-state="neutral" style="margin-left:auto;">Ready</div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="k">Buyer down payment</div>
+          <div class="v" id="out_down">—</div>
+          <div class="s">Bank/SBA %: <span id="out_bank_pct">—</span></div>
+        </div>
+
+        <div class="kpi">
+          <div class="k">Monthly debt payments</div>
+          <div class="v" id="out_monthly">—</div>
+          <div class="s" id="out_breakdown">—</div>
+        </div>
+
+        <div class="kpi">
+          <div class="k">DSCR (simplified)</div>
+          <div class="v" id="out_dscr">—</div>
+          <div class="s" id="out_cash">—</div>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:14px;">
+        <strong>Disclaimer:</strong> Educational estimates only. Actual rates, fees, eligibility, and underwriting rules vary by provider.
+      </div>
+    </div>
+  
+
+  <section class="card" id="lead">
+  <div class="card-title">Get a financing game plan</div>
+  <p class="muted" style="margin-top:0;">
+    Want a quick sanity-check on your structure? Send the deal basics and we’ll reply with a suggested next step and
+    what lenders will care about most.
+  </p>
+
+  <form class="lead-form" data-df-lead-form="1">
+    <!-- Honeypot (bots fill this) -->
+    <input type="text" name="company" autocomplete="off" tabindex="-1" style="position:absolute;left:-9999px;opacity:0;" />
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Name</div>
+        <input class="input" name="name" type="text" placeholder="Jane Founder" required />
+      </div>
+      <div class="field">
+        <div class="label">Email</div>
+        <input class="input" name="email" type="email" placeholder="jane@company.com" required />
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Phone (optional)</div>
+        <input class="input" name="phone" type="tel" placeholder="(555) 555-5555" />
+      </div>
+      <div class="field">
+        <div class="label">Role</div>
+        <select class="input" name="role">
+          <option value="buyer" selected>Buyer</option>
+          <option value="seller">Seller</option>
+          <option value="broker">Broker</option>
+          <option value="advisor">Advisor</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="label">What are you trying to buy? (1–2 sentences)</div>
+      <textarea class="input" name="message" rows="4" placeholder="Business type, price range, timeline, and what you already have lined up." required></textarea>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Purchase Price ($)</div>
+        <input class="input" name="purchase_price" type="number" min="0" step="1000" placeholder="500000" />
+      </div>
+      <div class="field">
+        <div class="label">Cash available for down payment ($)</div>
+        <input class="input" name="cash_down" type="number" min="0" step="1000" placeholder="75000" />
+      </div>
+    </div>
+
+    <!-- Optional hidden results payload (filled by lead.js when present) -->
+    <input type="hidden" name="tool_results" value="" />
+
+    <label class="consent">
+      <input type="checkbox" name="consent" required />
+      <span>I agree to be contacted about this request. No spam, no selling my info.</span>
+    </label>
+
+    <div class="cta-row" style="margin-top:12px;">
+      <button class="btn btn-primary" type="submit">Send</button>
+      <button class="btn btn-ghost" type="button" data-df-fill-results="1">Attach calculator results</button>
+      <span class="pill" data-df-status="1" data-state="neutral">Ready</span>
+    </div>
+
+    <div class="note" style="margin-top:10px;">
+      Educational only. Submitting this form does not guarantee approval or funding.
+    </div>
+  </form>
+</section>
+</main>
+</body>
+</html>

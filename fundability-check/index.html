@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fundability Quick Check</title>
+  <meta name="description" content="A fast fundability estimate based on time in business, revenue, bank activity, credit and docs. Educational only." />
+  <meta property="og:title" content="Fundability Quick Check" />
+  <meta property="og:description" content="A fast fundability estimate based on time in business, revenue, bank activity, credit and docs. Educational only." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/img/og.png" />
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script defer src="/assets/js/core.js"></script>
+  <script defer src="/assets/js/embed.js"></script>
+  <script defer src="/assets/js/tools/fundability-check.js"></script>
+  <script defer src="/assets/js/lead.js"></script>
+</head>
+<body>
+  <header class="site-header" data-embed-hide>
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-mark" src="/assets/img/logo.svg" alt="Distilled Funding" />
+        <div class="brand-text">
+          <div class="brand-name">Distilled Funding</div>
+          <div class="brand-sub">Tools</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/deal-calculator/">Deal Calculator</a>
+        <a class="nav-link" href="/privacy.html">Privacy</a>
+        <a class="nav-link" href="/terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 22px 0 40px;">
+    <section class="hero" style="padding:0; margin-bottom: 10px;">
+      <div>
+        <h1 class="h1" style="font-size:34px; margin-bottom:10px;">Fundability Quick Check</h1>
+        <p class="lead" style="margin-bottom: 0;">
+          A fast estimate based on business age, revenue, bank activity, credit, and docs. Not a credit decision — just a compass.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Embed into Wix</div>
+        <p class="muted" style="margin-top:0;">
+          Use <code>?embed=1</code> for clean embeds.
+        </p>
+        <div class="codeblock">
+          <code>&lt;iframe src="https://YOUR-VERCEL-DOMAIN/fundability-check/?embed=1" style="width:100%;height:1050px;border:0"&gt;&lt;/iframe&gt;</code>
+        </div>
+      </div>
+    </section>
+
+    <div class="card">
+      <div class="form-grid">
+        <div>
+          <div class="card-title">Core Inputs</div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Time in business (months)</div>
+              <input class="input" id="in_months" type="number" value="18" min="0" step="1" />
+            </div>
+            <div class="field">
+              <div class="label">Monthly revenue ($)</div>
+              <input class="input" id="in_rev" type="number" value="45000" min="0" step="1000" />
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="label">Average bank balance ($)</div>
+            <input class="input" id="in_bal" type="number" value="25000" min="0" step="1000" />
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Credit score (owner)</div>
+              <select class="input" id="in_fico">
+                <option value="unknown">Not sure</option>
+                <option value="720_plus">720+</option>
+                <option value="680_719" selected>680–719</option>
+                <option value="620_679">620–679</option>
+                <option value="580_619">580–619</option>
+                <option value="below_580">&lt; 580</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">Profitability (recent 12 months)</div>
+              <select class="input" id="in_profit">
+                <option value="unknown">Not sure</option>
+                <option value="profitable" selected>Profitable</option>
+                <option value="break_even">Break-even</option>
+                <option value="loss">Loss</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Taxes</div>
+              <select class="input" id="in_taxes">
+                <option value="unknown">Not sure</option>
+                <option value="filed_clean" selected>Filed & clean</option>
+                <option value="filed_messy">Filed but messy</option>
+                <option value="not_filed">Not filed</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">Customer type</div>
+              <select class="input" id="in_b2b">
+                <option value="unknown">Mixed/unsure</option>
+                <option value="b2b" selected>B2B</option>
+                <option value="b2c">B2C</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <div class="label">Liens / judgments</div>
+              <select class="input" id="in_liens">
+                <option value="unknown">Not sure</option>
+                <option value="none" selected>None</option>
+                <option value="minor">Minor / resolved</option>
+                <option value="major">Major / active</option>
+              </select>
+            </div>
+            <div class="field">
+              <div class="label">Funding purpose</div>
+              <select class="input" id="in_purpose">
+                <option value="working_capital">Working capital</option>
+                <option value="acquisition" selected>Business acquisition</option>
+                <option value="inventory">Inventory</option>
+                <option value="refinance">Refinance</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="note">
+            This score is a directional estimate. Lenders care most about deposits, consistency, and documentation.
+          </p>
+        </div>
+
+        <div>
+          <div class="card-title">Results</div>
+
+          <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+            <button class="btn btn-primary" id="fq_calc" type="button">Score it</button>
+            <button class="btn btn-ghost" id="fq_reset" type="button">Reset</button>
+            <div id="fq_status" class="pill" data-state="neutral" style="margin-left:auto;">Ready</div>
+          </div>
+
+          <div class="kpi-grid" style="grid-template-columns: 1fr; margin-top: 14px;">
+            <div class="kpi">
+              <div class="k">Fundability score</div>
+              <div class="v" id="out_score">—</div>
+              <div class="s">Tier: <strong id="out_tier">—</strong></div>
+            </div>
+
+            <div class="kpi">
+              <div class="k">Best-fit options (based on inputs)</div>
+              <pre class="s" id="out_recs" style="white-space:pre-wrap;margin:10px 0 0 0;"></pre>
+            </div>
+
+            <div class="kpi">
+              <div class="k">Next steps (to improve approvals)</div>
+              <pre class="s" id="out_next" style="white-space:pre-wrap;margin:10px 0 0 0;"></pre>
+              <div class="note" id="out_note"></div>
+            </div>
+          </div>
+
+          <div class="note" style="margin-top: 10px;">
+            <strong>Disclaimer:</strong> Educational only. This is not a loan approval, offer, or commitment.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="card" id="lead">
+  <div class="card-title">Get a financing game plan</div>
+  <p class="muted" style="margin-top:0;">
+    Want a quick sanity-check on your structure? Send the deal basics and we’ll reply with a suggested next step and
+    what lenders will care about most.
+  </p>
+
+  <form class="lead-form" data-df-lead-form="1">
+    <!-- Honeypot (bots fill this) -->
+    <input type="text" name="company" autocomplete="off" tabindex="-1" style="position:absolute;left:-9999px;opacity:0;" />
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Name</div>
+        <input class="input" name="name" type="text" placeholder="Jane Founder" required />
+      </div>
+      <div class="field">
+        <div class="label">Email</div>
+        <input class="input" name="email" type="email" placeholder="jane@company.com" required />
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Phone (optional)</div>
+        <input class="input" name="phone" type="tel" placeholder="(555) 555-5555" />
+      </div>
+      <div class="field">
+        <div class="label">Role</div>
+        <select class="input" name="role">
+          <option value="buyer" selected>Buyer</option>
+          <option value="seller">Seller</option>
+          <option value="broker">Broker</option>
+          <option value="advisor">Advisor</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="label">What are you trying to buy? (1–2 sentences)</div>
+      <textarea class="input" name="message" rows="4" placeholder="Business type, price range, timeline, and what you already have lined up." required></textarea>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <div class="label">Purchase Price ($)</div>
+        <input class="input" name="purchase_price" type="number" min="0" step="1000" placeholder="500000" />
+      </div>
+      <div class="field">
+        <div class="label">Cash available for down payment ($)</div>
+        <input class="input" name="cash_down" type="number" min="0" step="1000" placeholder="75000" />
+      </div>
+    </div>
+
+    <!-- Optional hidden results payload (filled by lead.js when present) -->
+    <input type="hidden" name="tool_results" value="" />
+
+    <label class="consent">
+      <input type="checkbox" name="consent" required />
+      <span>I agree to be contacted about this request. No spam, no selling my info.</span>
+    </label>
+
+    <div class="cta-row" style="margin-top:12px;">
+      <button class="btn btn-primary" type="submit">Send</button>
+      <button class="btn btn-ghost" type="button" data-df-fill-results="1">Attach calculator results</button>
+      <span class="pill" data-df-status="1" data-state="neutral">Ready</span>
+    </div>
+
+    <div class="note" style="margin-top:10px;">
+      Educational only. Submitting this form does not guarantee approval or funding.
+    </div>
+  </form>
+</section>
+  </main>
+</body>
+</html>

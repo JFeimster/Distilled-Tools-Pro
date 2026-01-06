@@ -1,0 +1,623 @@
+{
+  "partners": [
+    {
+      "name": "Lendio",
+      "status": "",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "Marketplace"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Uncapped",
+      "status": "Active",
+      "affiliate_url": "https://portal.weareuncapped.com/registration?referral=moonshinecapital",
+      "commission": "",
+      "type_tags": [
+        "E-commerce",
+        "Line of Credit",
+        "Working Capital"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Ramp",
+      "status": "",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "Financing Consulting"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Fundera",
+      "status": "",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "Marketplace"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "David Allen Capital",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically 2-8% of funded amount",
+      "type_tags": [
+        "Merchant Cash Advance",
+        "Working Capital"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Credit Suite",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically a flat fee per referral",
+      "type_tags": [
+        "Business Credit",
+        "Financing Consulting"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Fora Financial",
+      "status": "Active",
+      "affiliate_url": "https://forafinancial.pxf.io/gOWX1v",
+      "commission": "Funded: 4%",
+      "type_tags": [
+        "Line of Credit",
+        "Merchant Cash Advance",
+        "SBA Loans",
+        "Term Loans",
+        "Working Capital"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Upstart",
+      "status": "Active",
+      "affiliate_url": "\u2022 Personal Loans http://upstart.9c65.net/qnKBjj\n\u2022 Auto Loans http://upstart-auto-loans.sjv.io/EEGLEP\n\u2022 Medical Loans http://upstart.9c65.net/jrMdr6\n\u2022 Wedding Loans http://upstart.9c65.net/Py2GyX\n\u2022 Home Improvement Loans http://upstart.9c65.net/JKmd27",
+      "commission": "The payout is 1.4% of funded loans.",
+      "type_tags": [
+        "Home Improvement",
+        "Personal Loans"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "ROK Financial",
+      "status": "Active",
+      "affiliate_url": "https://go.mypartner.io/business-financing/?ref=0014x00000H3JAsAAN",
+      "commission": "Varies; typically 1-3%",
+      "type_tags": [
+        "Equipment Financing",
+        "Merchant Cash Advance",
+        "SBA Loans",
+        "Term Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Credibly",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically 1-3%",
+      "type_tags": [
+        "Equipment Financing",
+        "Line of Credit",
+        "Merchant Cash Advance",
+        "SBA Loans",
+        "Working Capital"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Fund&Grow",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically a flat fee per client",
+      "type_tags": [
+        "Business Credit"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "7 Figures Funding",
+      "status": "Active",
+      "affiliate_url": "https://www.7figurescredit.com/?a_aid=MoonshineCapital",
+      "commission": "Varies; typically 2-3%",
+      "type_tags": [
+        "Business Credit Lines",
+        "Startup Funding"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "GoKapital",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically 1-3%",
+      "type_tags": [
+        "Business Loans",
+        "E-commerce",
+        "Equipment Financing",
+        "Real Estate Financing",
+        "SBA Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Uplyft Capital",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically 2-4%",
+      "type_tags": [
+        "Merchant Cash Advance",
+        "Working Capital"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "8fig",
+      "status": "Active",
+      "affiliate_url": "https://grow.8fig.co/lh7ictz6db3r",
+      "commission": "10%",
+      "type_tags": [
+        "E-commerce"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Guidant",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "Varies; typically a flat fee per referral",
+      "type_tags": [
+        "Rollover for Business Startups (ROBS)",
+        "SBA Loans",
+        "Unsecured Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "SellersFi",
+      "status": "Active",
+      "affiliate_url": "https://pstack.sellersfi.app/8lm0r34c4007",
+      "commission": "Varies; typically 1-3%",
+      "type_tags": [
+        "E-commerce"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Onramp",
+      "status": "Active",
+      "affiliate_url": "https://onrampfunds.partnerlinks.io/5pthrqrv5iqm",
+      "commission": "Typically 1-3%",
+      "type_tags": [
+        "E-commerce"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "EquityNet",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Casca",
+      "status": "Pending",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "SBA Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Visio Lending",
+      "status": "Active",
+      "affiliate_url": "https://visio-lending.pxf.io/DyrDqo",
+      "commission": "Qualified Lead: $50.00",
+      "type_tags": [
+        "Real Estate Financing"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Capchase",
+      "status": "",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "E-commerce"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Business Credit Workshop",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "The Finance Factory",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "DLP Capital",
+      "status": "Active",
+      "affiliate_url": "https://dlpcapitol.sjv.io/c/4069422/1755254/20525",
+      "commission": "Lead Converted to Contact: $250.00",
+      "type_tags": [
+        "Real Estate Financing"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "OPM Mastery",
+      "status": "Active",
+      "affiliate_url": "https://opmmastery.referralrock.com/l/JASONFEIMS03/",
+      "commission": "",
+      "type_tags": [
+        "Business Credit"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Finta.io",
+      "status": "Active",
+      "affiliate_url": "http://refer.finta.io/jason",
+      "commission": "10%",
+      "type_tags": [
+        "Financing Consulting"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Payability",
+      "status": "Active",
+      "affiliate_url": "https://fas.st/t/V6y7B6XZ",
+      "commission": "",
+      "type_tags": [
+        "E-commerce"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Gator Lending",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "Real Estate Financing"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "New Silver",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/ItIN",
+      "commission": "$50 per completed loan application\n$750 per qualified sale",
+      "type_tags": [
+        "Real Estate Financing"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "http://cashusa.com/",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/IwM9",
+      "commission": "The payout is 76% of sales",
+      "type_tags": [
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "SuperMoney",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/IwMA",
+      "commission": "Payout of up to $750 per funded loan / sale.",
+      "type_tags": [
+        "Debt Consolidation",
+        "Home Improvement",
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "http://PersonalLoans.com",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/IpnR",
+      "commission": "The payout is 76% of sales per approved application.",
+      "type_tags": [
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Stilt",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/IwSM",
+      "commission": "The payout is 0.8% on Approved Loan orders.",
+      "type_tags": [
+        "Auto Refinance",
+        "Debt Consolidation",
+        "Home Improvement",
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "Spot Light Loans",
+      "status": "Active",
+      "affiliate_url": "https://fxo.co/IqZE",
+      "commission": "",
+      "type_tags": [
+        "Installment Loans",
+        "Payday Loans",
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "BadCreditLoans.com",
+      "status": "Active",
+      "affiliate_url": "",
+      "commission": "76% on approved application.",
+      "type_tags": [
+        "Personal Loans"
+      ],
+      "accepts_startups": true,
+      "accepts_sole_props": true,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    },
+    {
+      "name": "MaxLend",
+      "status": "",
+      "affiliate_url": "",
+      "commission": "",
+      "type_tags": [
+        "Installment Loans",
+        "Payday Loans",
+        "Personal Loans"
+      ],
+      "accepts_startups": false,
+      "accepts_sole_props": false,
+      "min_credit_score": null,
+      "min_monthly_rev": null,
+      "time_in_business_months": null,
+      "states": "",
+      "notes": ""
+    }
+  ]
+}

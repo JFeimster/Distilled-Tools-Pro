@@ -1,0 +1,116 @@
+<!docty
+
+        <div class="row2" style="margin-left:auto; min-width: 360px;">
+          <div class="field" style="min-width: 110px;">
+            <div class="label">Your FICO</div>
+            <input class="input" id="f_fico" type="number" min="300" max="850" step="5" placeholder="e.g., 680" />
+          </div>
+          <div class="field" style="min-width: 120px;">
+            <div class="label">Your rev/mo</div>
+            <input class="input" id="f_rev" type="number" min="0" step="1000" placeholder="e.g., 45000" />
+          </div>
+          <div class="field" style="min-width: 120px;">
+            <div class="label">Time in biz (mo)</div>
+            <input class="input" id="f_tib" type="number" min="0" step="1" placeholder="e.g., 18" />
+          </div>
+        </div>
+
+        <label class="tag-check" style="padding:10px 12px; margin-left:auto;">
+          <input id="f_known_only" type="checkbox" />
+          <span>Exclude unknown minimums</span>
+        </label>
+pe html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Funding Directory</title>
+  <meta name="description" content="Search and filter our funding partners by product type, tags, and eligibility. Educational only." />
+  <meta property="og:title" content="Funding Directory" />
+  <meta property="og:description" content="Search and filter our funding partners by product type, tags, and eligibility." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/img/og.png" />
+  <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script defer src="/assets/js/core.js"></script>
+  <script defer src="/assets/js/embed.js"></script>
+  <script defer src="/assets/js/tools/directory.js"></script>
+</head>
+<body>
+  <header class="site-header" data-embed-hide>
+    <div class="container header-inner">
+      <div class="brand">
+        <img class="brand-mark" src="/assets/img/logo.svg" alt="Distilled Funding" />
+        <div class="brand-text">
+          <div class="brand-name">Distilled Funding</div>
+          <div class="brand-sub">Tools</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/deal-calculator/">Deal Calculator</a>
+        <a class="nav-link" href="/fundability-check/">Fundability</a>
+        <a class="nav-link" href="/privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 22px 0 40px;">
+    <section class="hero" style="padding:0; margin-bottom: 10px;">
+      <div>
+        <h1 class="h1" style="font-size:34px; margin-bottom:10px;">Funding Directory</h1>
+        <p class="lead" style="margin-bottom: 0;">
+          Search partners by product type and eligibility. Fast filters, no fluff.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Embed into Wix</div>
+        <p class="muted" style="margin-top:0;">
+          Use <code>?embed=1</code> for clean embeds.
+        </p>
+        <div class="codeblock">
+          <code>&lt;iframe src="https://YOUR-VERCEL-DOMAIN/directory/?embed=1" style="width:100%;height:1200px;border:0"&gt;&lt;/iframe&gt;</code>
+        </div>
+      </div>
+    </section>
+
+    <div class="card">
+      <div class="dir-controls">
+        <div class="search">
+          <input class="input" id="q" type="search" placeholder="Search (e.g., Marketplace, Line of Credit, MCA)" />
+          <button class="btn btn-ghost" id="clear" type="button">Clear</button>
+        </div>
+
+        <label class="tag-check" style="padding:10px 12px;">
+          <input id="f_startups" type="checkbox" />
+          <span>Startups OK</span>
+        </label>
+        <label class="tag-check" style="padding:10px 12px;">
+          <input id="f_sole" type="checkbox" />
+          <span>Sole props OK</span>
+        </label>
+
+        <div class="pill" data-state="neutral" style="margin-left:auto;">
+          Results: <strong id="count">0</strong>
+        </div>
+      </div>
+
+      <div style="margin-top: 14px;">
+        <div class="muted" style="margin-bottom: 8px;">Filter by tags:</div>
+        <div id="tagFilters" class="tag-row"></div>
+      </div>
+
+      <div id="list" class="dir-grid" style="margin-top: 14px;"></div>
+
+      <div class="note" style="margin-top: 12px;">
+        <strong>Tip:</strong> You can pre-filter via URL params: <code>min_fico</code>, <code>min_rev</code>, <code>min_tib</code>, <code>tag</code>.
+        
+        <strong>Admin note:</strong> Internal links are mapped via <code>/assets/data/product-pages.json</code>.
+        
+        <strong>Disclaimer:</strong> Educational only. Products and eligibility vary by state, industry, and underwriting.
+      </div>
+    </div>
+  </main>
+</body>
+</html>
