@@ -1,0 +1,66 @@
+[
+  {
+    "id": "lean",
+    "name": "Lean Operator",
+    "components": "ChatGPT, Tally, Google Workspace",
+    "coverage": [
+      "prospect",
+      "intake",
+      "documents",
+      "calls"
+    ],
+    "monthly": 100,
+    "setup": 300,
+    "notes": "Manual handoffs; test one workflow before integrating."
+  },
+  {
+    "id": "connected",
+    "name": "Connected Broker",
+    "components": "ChatGPT, HubSpot, Make, Tally",
+    "coverage": [
+      "prospect",
+      "intake",
+      "documents",
+      "calls",
+      "followup",
+      "pipeline"
+    ],
+    "monthly": 250,
+    "setup": 1500,
+    "notes": "CRM-centered workflow orchestration and approvals."
+  },
+  {
+    "id": "agency",
+    "name": "Automation Agency",
+    "components": "n8n, CRM, AI APIs, Notion",
+    "coverage": [
+      "prospect",
+      "intake",
+      "documents",
+      "calls",
+      "followup",
+      "lenders",
+      "pipeline"
+    ],
+    "monthly": 600,
+    "setup": 3500,
+    "notes": "Requires access control, monitoring and exception handling."
+  },
+  {
+    "id": "custom",
+    "name": "Custom AI Infrastructure",
+    "components": "MCP, Supabase, Vercel, BrokerFlow AI (evaluate availability)",
+    "coverage": [
+      "prospect",
+      "intake",
+      "documents",
+      "calls",
+      "followup",
+      "lenders",
+      "pipeline"
+    ],
+    "monthly": 1200,
+    "setup": 8000,
+    "notes": "Illustrative architecture, not a verified product integration or pricing quote."
+  }
+]
