@@ -1,3 +1,5 @@
+<img width="1774" height="887" alt="social-preview-v1" src="https://github.com/user-attachments/assets/ddd8acff-8590-4a9b-9f8f-706c3c7be4b0" />
+
 # Distilled Tools Pro (Foundation)
 
 This project is designed to be:
