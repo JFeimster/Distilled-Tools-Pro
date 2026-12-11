@@ -1,0 +1,61 @@
+name: Record calculator walkthrough
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install recording tools
+        run: |
+          npm install --no-save playwright@1.57.0
+          npx playwright install --with-deps chromium
+      - name: Record calculator
+        run: |
+          mkdir -p recording
+          cat > record.cjs <<'SCRIPT'
+          const { chromium } = require('playwright');
+
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const context = await browser.newContext({
+              viewport: { width: 1920, height: 1080 },
+              recordVideo: { dir: 'recording', size: { width: 1920, height: 1080 } }
+            });
+            const page = await context.newPage();
+            const video = page.video();
+            await page.goto('https://distilled-tools-pro.vercel.app/ai-loan-broker-roi/', { waitUntil: 'networkidle', timeout: 60000 });
+            await page.getByText('25.33 hrs', { exact: true }).waitFor({ timeout: 15000 });
+            await page.waitForTimeout(3000);
+            await page.locator('#rate').scrollIntoViewIfNeeded();
+            await page.waitForTimeout(4500);
+            await page.getByRole('heading', { name: '02 / Workflow volume' }).scrollIntoViewIfNeeded();
+            await page.waitForTimeout(4500);
+            await page.locator('#results-title').scrollIntoViewIfNeeded();
+            await page.waitForTimeout(7000);
+            await context.close();
+            await browser.close();
+            await video.saveAs('recording/calculator-walkthrough.webm');
+          })().catch(error => { console.error(error); process.exitCode = 1; });
+          SCRIPT
+          node record.cjs
+      - name: Convert and verify
+        run: |
+          ffmpeg -hide_banner -loglevel error -y -i recording/calculator-walkthrough.webm -c:v libx264 -pix_fmt yuv420p -movflags +faststart recording/calculator-walkthrough.mp4
+          ffmpeg -v error -i recording/calculator-walkthrough.mp4 -f null -
+          ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of json recording/calculator-walkthrough.mp4
+      - name: Upload recording
+        uses: actions/upload-artifact@v4
+        with:
+          name: calculator-walkthrough
+          path: recording/calculator-walkthrough.mp4
+          if-no-files-found: error
+          retention-days: 7
