@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {calculateROI} from '../assets/js/tools/roi-engine.mjs';
+const workflows=JSON.parse(readFileSync(new URL('../assets/data/ai-loan-broker-workflows.json',import.meta.url),'utf8'));
+const defaults={"rate":75,"monthly":250,"setup":1500,"realization":100};
+test("article baseline",()=>assert.ok((()=>{const r=calculateROI(defaults,workflows);return Math.abs(r.hours-25.3333333333333)<1e-9&&Math.abs(r.annualHours-304)<1e-9&&Math.abs(r.gross-1900)<1e-9&&Math.abs(r.net-1650)<1e-9&&r.costs===4500&&Math.abs(r.annualNet-18300)<1e-8&&Math.abs(r.roi-406.6666666667)<1e-7&&Math.abs(r.payback-.909090909)<1e-8;})()));
+test("all enabled",()=>assert.ok((()=>Math.abs(calculateROI(defaults,workflows.map(w=>({...w,enabled:true}))).hours-38.6666666667)<1e-7)()));
+test("all disabled",()=>assert.ok((()=>{const r=calculateROI(defaults,workflows.map(w=>({...w,enabled:false})));return r.hours===0&&r.net===-250&&r.payback===null&&r.ranked.length===0;})()));
+test("zero recurring",()=>assert.ok((()=>Math.abs(calculateROI({...defaults,monthly:0},workflows).net-1900)<1e-9)()));
+test("zero implementation",()=>assert.ok((()=>calculateROI({...defaults,setup:0},workflows).payback===0)()));
+test("zero total costs",()=>assert.ok((()=>calculateROI({...defaults,monthly:0,setup:0},workflows).roi===null)()));
+test("zero realization",()=>assert.ok((()=>calculateROI({...defaults,realization:0},workflows).gross===0)()));
+test("negative return",()=>assert.ok((()=>calculateROI({...defaults,monthly:5000},workflows).roi<0&&calculateROI({...defaults,monthly:5000},workflows).payback===null)()));
+test("invalid inputs",()=>assert.ok((()=>{const r=calculateROI({rate:"bad",monthly:-5,setup:Infinity,realization:200},[{enabled:true,tasks:-100,minutes:"x"}]);return r.gross===0&&r.costs===0&&r.realization===100;})()));
+test("decimal values",()=>assert.ok((()=>Math.abs(calculateROI({rate:10,monthly:0,setup:0,realization:50},[{enabled:true,tasks:2.5,minutes:6}]).hours-.125)<1e-12)()));
+test("large values",()=>assert.ok((()=>{const r=calculateROI({rate:1e200,monthly:1e200,setup:1e200,realization:100},[{enabled:true,tasks:1e200,minutes:1e200}]);return Number.isFinite(r.annualNet)&&Number.isFinite(r.roi);})()));
+test("ranking",()=>assert.ok((()=>calculateROI(defaults,workflows).ranked[0].id==="documents")()));

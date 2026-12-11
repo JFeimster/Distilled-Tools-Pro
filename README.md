@@ -130,3 +130,9 @@ What it does:
 - Builds a Directory link with numeric params + lane tags:
   - min_fico, min_rev, min_tib, known_only
   - tag=... (lane tags)
+
+## AI Loan Broker Automation ROI Calculator
+- Page: /ai-loan-broker-roi/
+- Embed: /ai-loan-broker-roi/?embed=1
+- Tests: `node --test tests/roi-engine.test.mjs`
+- See docs/AI-LOAN-BROKER-ROI.md and docs/EMBED-INTEGRATION.md.

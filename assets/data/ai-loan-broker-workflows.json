@@ -1,0 +1,79 @@
+[
+  {
+    "id": "prospect",
+    "name": "Prospect research",
+    "tasks": 50,
+    "minutes": 10,
+    "enabled": false,
+    "difficulty": "Moderate",
+    "systems": "Approved research sources and CRM",
+    "approval": "Approve prospect and outreach before contact.",
+    "first": "Test research summaries against ten approved prospects."
+  },
+  {
+    "id": "intake",
+    "name": "Borrower intake and qualification",
+    "tasks": 40,
+    "minutes": 8,
+    "enabled": true,
+    "difficulty": "Low–moderate",
+    "systems": "Digital intake and CRM",
+    "approval": "Review intake before funding recommendations; no credit decisions.",
+    "first": "Use a standardized intake checklist on sanitized inquiries."
+  },
+  {
+    "id": "documents",
+    "name": "Document collection",
+    "tasks": 80,
+    "minutes": 5,
+    "enabled": true,
+    "difficulty": "Moderate",
+    "systems": "Secure storage and lender checklists",
+    "approval": "Review discrepancies and authorize submissions.",
+    "first": "Compare received documents with one approved checklist."
+  },
+  {
+    "id": "calls",
+    "name": "Call summaries and CRM updates",
+    "tasks": 30,
+    "minutes": 10,
+    "enabled": true,
+    "difficulty": "Low",
+    "systems": "Authorized transcripts and CRM",
+    "approval": "Confirm material financial details and commitments.",
+    "first": "Test an authorized, sanitized transcript against your CRM template."
+  },
+  {
+    "id": "followup",
+    "name": "Borrower follow-up",
+    "tasks": 60,
+    "minutes": 5,
+    "enabled": false,
+    "difficulty": "Moderate",
+    "systems": "CRM, approved templates and messaging",
+    "approval": "Honor consent and opt-outs; approve consequential messages.",
+    "first": "Draft a follow-up queue without sending messages."
+  },
+  {
+    "id": "lenders",
+    "name": "Lender research and funding fit",
+    "tasks": 20,
+    "minutes": 15,
+    "enabled": true,
+    "difficulty": "High",
+    "systems": "Current lender criteria and validated borrower profiles",
+    "approval": "Review suitability and authorize any submission.",
+    "first": "Compare one reviewed profile against documented criteria."
+  },
+  {
+    "id": "pipeline",
+    "name": "Pipeline management and deal triage",
+    "tasks": 20,
+    "minutes": 10,
+    "enabled": true,
+    "difficulty": "Moderate",
+    "systems": "CRM, stage definitions and timestamps",
+    "approval": "Approve material stage changes and closures.",
+    "first": "Build a read-only daily overdue-task briefing."
+  }
+]
