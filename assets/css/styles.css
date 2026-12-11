@@ -327,3 +327,9 @@ select.input{ appearance: none; }
   .dir-grid{ grid-template-columns: 1fr; }
 }
 .dir-card .card-title{ font-size: 16px; }
+
+/* Readable native/visited anchor buttons without overriding primary button colors. */
+a.btn-small,a.btn-small:visited{color:var(--text)}
+a.btn-primary:visited{color:#0b0d10}
+a.btn-ghost:visited{color:var(--text)}
+a.btn-small:hover,a.btn-small:focus-visible{border-color:var(--text)}
