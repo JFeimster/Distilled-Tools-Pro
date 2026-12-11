@@ -41,9 +41,10 @@ jobs:
             await page.waitForTimeout(4500);
             await page.locator('#results-title').scrollIntoViewIfNeeded();
             await page.waitForTimeout(7000);
+            await page.close();
+            await video.saveAs('recording/calculator-walkthrough.webm');
             await context.close();
             await browser.close();
-            await video.saveAs('recording/calculator-walkthrough.webm');
           })().catch(error => { console.error(error); process.exitCode = 1; });
           SCRIPT
           node record.cjs
